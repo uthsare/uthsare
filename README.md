@@ -43,10 +43,11 @@ I'm a **Full Stack Developer** with a passion for **DevOps, Cloud Infrastructure
 ## 🏆 Featured Projects
 
 ### Infrastructure & DevOps (Coming Soon)
-- **[docker-complete-guide](https://github.com/uthsare/docker-complete-guide)** - Docker fundamentals with multi-stage builds and optimization
-- **[terraform-aws-infrastructure](https://github.com/uthsare/terraform-aws-infrastructure)** - AWS infrastructure automation using Terraform
-- **[github-actions-cicd-demo](https://github.com/uthsare/github-actions-cicd-demo)** - Complete CI/CD pipeline with GitHub Actions
-- **[k8s-deployment-guide](https://github.com/uthsare/k8s-deployment-guide)** - Kubernetes manifests and best practices
+- **[# Automated-Infrastructure-Management-with-Ansible](https://github.com/uthsare/Automated-Infrastructure-Management-with-Ansible.git)** - Ansible setup for a Home Lab
+- **[docker-complete-guide](https://github.com/uthsare/docker-complete-guide)** - Docker fundamentals with multi-stage builds and optimization (Up Coming)
+- **[terraform-aws-infrastructure](https://github.com/uthsare/terraform-aws-infrastructure)** - AWS infrastructure automation using Terraform (Up Coming)
+- **[github-actions-cicd-demo](https://github.com/uthsare/github-actions-cicd-demo)** - Complete CI/CD pipeline with GitHub Actions (Up Coming)
+- **[k8s-deployment-guide](https://github.com/uthsare/k8s-deployment-guide)** - Kubernetes manifests and best practices (Up Coming)
 
 ### Full Stack Projects
 - **[Online-Chat-Application](https://github.com/uthsare/Online-Chat-Application)** - Real-time chat using WebSockets
@@ -75,7 +76,7 @@ Currently building expertise in:
 - ✅ Infrastructure as Code with Terraform
 - ✅ Advanced CI/CD pipeline design
 - ✅ Cloud architecture and design patterns
-- ✅ DevOps best practices and automation
+- ✅ DevOps best practices and automation with Ansible
 
 ---
 
@@ -83,7 +84,7 @@ Currently building expertise in:
 
 - 💼 **LinkedIn:** [linkedin.com/in/uthsarabasnayake](www.linkedin.com/in/uthsara-basnayake-82670122b)
 - 🐦 **Twitter:** [@uthsare](https://twitter.com/)
-- 📧 **Email:** [uthsara2k02@gmail.com](mailto:your-email@example.com)
+- 📧 **Email:** [uthsarabasnayake@proton.me](mailto:uthsarabasnayake@proton.me)
 - 📄 **Portfolio:** [uthsara.netlify.app](https://uthsara.netlify.app/)
 
 ---
